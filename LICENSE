@@ -1,0 +1,26 @@
+goodix-gxfp51a0-linux — Dual-Component Licensing
+================================================
+
+This repository contains both a Linux kernel module and userspace components,
+licensed according to the conventions of the Linux kernel and libfprint
+ecosystems. Individual source files also carry SPDX-License-Identifier headers.
+
+1. Kernel module (`kernel/`)
+   - Licensed under the GNU General Public License, version 2 (GPL-2.0).
+   - `kernel/gxfp51a0_uapi.h` is licensed under `GPL-2.0 WITH Linux-syscall-note`
+     so userspace programs may include the ioctl UAPI header under their own
+     licenses.
+   - Full license text: LICENSES/GPL-2.0.txt
+
+2. Userspace driver, matcher, tools, and scripts
+   (`tod-driver/`, `tools/`, `udev/`, `systemd/`, `install.sh`, `uninstall.sh`)
+   - Licensed under the GNU Lesser General Public License, version 2.1 or later
+     (LGPL-2.1-or-later).
+   - `tod-driver/fastbrief/sigfm.{c,h}` retains its original LGPL-2.1-or-later
+     copyright notices from the libfprint SIGFM contributors.
+   - Full license text: LICENSES/LGPL-2.1-or-later.txt
+
+Warranty Disclaimer
+-------------------
+This software is provided "AS IS", without warranty of any kind, express or
+implied. See the respective full license texts in `LICENSES/` for details.
